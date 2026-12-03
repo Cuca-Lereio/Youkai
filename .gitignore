@@ -1,0 +1,22 @@
+# Credenciais e configuração local
+.env
+.env.*
+!.env.example
+config.json
+config.json.*
+
+# Dados e arquivos gerados
+data/
+logs/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.zip
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/

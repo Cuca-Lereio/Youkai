@@ -35,6 +35,8 @@ A divisão em módulos facilita a manutenção e a separação das responsabilid
 
 Os arquivos exportados incluem mecanismos de verificação de integridade. O armazenamento persistente utiliza SQLite e possui suporte a migração de esquema.
 
-## Limitações
+## Validação e operação
 
-Esta é uma descrição baseada em inspeção estática do código. Não foram medidos desempenho, disponibilidade, capacidade de atendimento ou segurança em produção. Não há afirmação de microserviços independentes ou de distribuição entre servidores físicos.
+A arquitetura modular é utilizada pelo Youkai em seu ambiente real de operação no Discord. Os fluxos funcionais foram testados durante o desenvolvimento e validados no uso da comunidade, conforme informado pelo responsável pelo sistema.
+
+A evolução da arquitetura acompanha as necessidades operacionais, com foco na separação de responsabilidades, no gerenciamento de recursos e na manutenção das funcionalidades. Esta documentação apresenta uma visão de alto nível, preservando os detalhes internos da implantação.

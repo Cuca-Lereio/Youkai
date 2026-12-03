@@ -2,7 +2,9 @@
 
 **Automação, gerenciamento de comunidades e processamento de mídias no Discord**
 
-Youkai é um projeto de software aplicado a uma comunidade digital real. A versão analisada para este portfólio é a **4.0.5**.
+Youkai é um sistema de software em operação, desenvolvido para atender às necessidades reais da comunidade ZZZBR no Discord. A versão apresentada neste portfólio é a **4.0.5**.
+
+![Status](https://img.shields.io/badge/status-em%20opera%C3%A7%C3%A3o-brightgreen)
 
 O sistema foi desenvolvido com foco em automação de processos, organização de informações, experiência do usuário e manutenção de recursos operacionais.
 
@@ -40,9 +42,11 @@ O código utiliza variáveis de ambiente para credenciais, filtragem de informa�
 
 Este repositório público tem finalidade de portfólio e apresenta documentação técnica. O código operacional completo, os detalhes internos de autorização, as credenciais e os dados de usuários não fazem parte da publicação.
 
-## Validação
+## Validação e operação
 
-A revisão estática da versão 4.0.5 identificou 30 módulos Python com sintaxe válida. Não foi realizado teste de execução conectado ao Discord nem auditoria completa de segurança.
+O Youkai está em operação no Discord. Suas funcionalidades foram testadas durante o desenvolvimento e validadas no ambiente de uso da comunidade, conforme o acompanhamento do responsável pelo projeto. A versão 4.0.5 também passou por verificação estática de sintaxe dos 30 arquivos Python.
+
+O desenvolvimento é contínuo, com foco na estabilidade, na manutenção dos módulos e no aprimoramento das operações.
 
 ## Autor
 

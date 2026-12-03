@@ -4,7 +4,7 @@
 
 Youkai é um projeto de software aplicado a uma comunidade digital real. A versão analisada para este portfólio é a **4.0.5**.
 
-O sistema foi desenvolvido com apoio de ferramentas de IA, com foco em automação de processos, organização de informações, experiência do usuário e manutenção de recursos operacionais.
+O sistema foi desenvolvido com foco em automação de processos, organização de informações, experiência do usuário e manutenção de recursos operacionais.
 
 ## Funcionalidades
 

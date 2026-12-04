@@ -37,6 +37,6 @@ Os arquivos exportados incluem mecanismos de verificação de integridade. O arm
 
 ## Validação e operação
 
-A arquitetura modular é utilizada pelo Youkai em seu ambiente real de operação no Discord. Os fluxos funcionais foram testados durante o desenvolvimento e validados no uso da comunidade, conforme informado pelo responsável pelo sistema.
+A arquitetura modular é utilizada pelo Youkai em seu ambiente real de operação no Discord. Os fluxos funcionais foram testados durante o desenvolvimento e validados no uso da comunidade.
 
 A evolução da arquitetura acompanha as necessidades operacionais, com foco na separação de responsabilidades, no gerenciamento de recursos e na manutenção das funcionalidades. Esta documentação apresenta uma visão de alto nível, preservando os detalhes internos da implantação.

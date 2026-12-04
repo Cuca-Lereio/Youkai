@@ -1,55 +1,46 @@
 # Youkai
 
-**Automação, gerenciamento de comunidades e processamento de mídias no Discord**
+![Status: em operação](https://img.shields.io/badge/status-em%20opera%C3%A7%C3%A3o-brightgreen)
 
-Youkai é um sistema de software em operação, desenvolvido para atender às necessidades reais da comunidade ZZZBR no Discord. A versão apresentada neste portfólio é a **4.0.5**.
+Bot desenvolvido para automatizar tarefas e facilitar a administração da comunidade ZZZBR no Discord. O projeto está em operação e recebe atualizações conforme as necessidades da equipe.
 
-![Status](https://img.shields.io/badge/status-em%20opera%C3%A7%C3%A3o-brightgreen)
-
-O sistema foi desenvolvido com foco em automação de processos, organização de informações, experiência do usuário e manutenção de recursos operacionais.
+**Versão documentada:** 4.0.5
 
 ## Funcionalidades
 
-- Central de publicação de mídias com prévia e personalização de conteúdo.
-- Exportação de históricos de canais em HTML e pacotes ZIP.
-- Arquivamento de anexos, mídias e informações de transcrições.
-- Fluxos de atendimento privado e organização de registros administrativos.
-- Configurações persistentes e gerenciamento de acesso por servidor.
-- Monitoramento de recursos para operações de processamento de arquivos.
+- Publicação de mídias com prévia e personalização do conteúdo.
+- Transcrição de canais e exportação de históricos em HTML e ZIP.
+- Arquivamento de mídias e anexos.
+- Atendimento privado e organização de registros de moderação.
+- Configurações persistentes e controle de acesso por servidor.
+- Monitoramento do consumo de recursos durante o processamento de arquivos.
 
 ## Tecnologias
 
-| Tecnologia | Aplicação |
+| Tecnologia | Uso |
 | --- | --- |
-| Python | Lógica do sistema e organização modular |
-| discord.py | Integração com a API do Discord e interfaces de interação |
-| asyncio | Operações assíncronas |
-| aiohttp | Transferência de mídias via HTTP |
-| SQLite | Persistência de configurações e dados operacionais |
-| HTML, CSS e SVG | Interface dos arquivos exportados |
+| Python | Lógica e organização dos módulos |
+| discord.py | Integração com o Discord |
+| asyncio e aiohttp | Operações assíncronas e transferências HTTP |
+| SQLite | Persistência e migração de dados |
+| HTML, CSS e SVG | Interface das transcrições exportadas |
 | ZIP e SHA-256 | Empacotamento e verificação de integridade |
-| Linux / cgroups | Monitoramento de recursos |
+| Linux e cgroups | Monitoramento de recursos |
 
 ## Arquitetura
 
-A versão 4.0.5 contém 30 arquivos Python, além de recursos visuais e configuração de implantação. A organização separa integração com o Discord, interfaces, publicação, persistência, exportação, gerenciamento de mídias e monitoramento.
+O sistema é dividido em módulos responsáveis pelas interfaces do Discord, publicação, transcrição, atendimento, persistência e monitoramento. Essa separação facilita a manutenção e a evolução das funcionalidades.
 
-Consulte a [visão geral da arquitetura](docs/arquitetura.md).
+[Documentação da arquitetura](docs/arquitetura.md)
 
 ## Segurança e privacidade
 
-O código utiliza variáveis de ambiente para credenciais, filtragem de informações sensíveis em logs, mecanismos de controle de acesso e verificações de integridade de arquivos. Esses mecanismos não constituem garantia de segurança absoluta.
+As credenciais são gerenciadas por variáveis de ambiente. O sistema utiliza controles de acesso, filtragem de dados sensíveis em logs e verificações de integridade dos arquivos.
 
-Este repositório público tem finalidade de portfólio e apresenta documentação técnica. O código operacional completo, os detalhes internos de autorização, as credenciais e os dados de usuários não fazem parte da publicação.
+Este repositório reúne a documentação pública do projeto. O código operacional e os dados da comunidade permanecem privados.
 
-## Validação e operação
+## Desenvolvimento
 
-O Youkai está em operação no Discord. Suas funcionalidades foram testadas durante o desenvolvimento e validadas no ambiente de uso da comunidade, conforme o acompanhamento do responsável pelo projeto. A versão 4.0.5 também passou por verificação estática de sintaxe dos 30 arquivos Python.
+As funcionalidades são testadas durante o desenvolvimento e utilizadas no dia a dia da comunidade. O projeto segue em evolução, com foco na estabilidade e na eficiência das operações.
 
-O desenvolvimento é contínuo, com foco na estabilidade, na manutenção dos módulos e no aprimoramento das operações.
-
-## Autor
-
-[Revyd Ribeiro Oliveira](https://github.com/Cuca-Lereio) — formado em Análise e Desenvolvimento de Sistemas.
-
-Projeto independente, sem afiliação oficial ao Discord ou à HoYoverse.
+**Desenvolvimento:** [Revyd Ribeiro Oliveira](https://github.com/Cuca-Lereio)

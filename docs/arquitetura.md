@@ -1,42 +1,41 @@
-# Arquitetura do Youkai — visão geral
+# Arquitetura do Youkai
 
-Referência: código-fonte da versão 4.0.5.
+Versão 4.0.5
 
-## Componentes
+O Youkai é organizado em módulos para separar as interações com o Discord das operações de publicação, exportação, atendimento e armazenamento.
+
+## Visão geral
 
 ```mermaid
 flowchart TD
-    A[Usuário no Discord] --> B[Integração e interfaces]
-    B --> C[Orquestração de operações]
+    A[Usuário no Discord] --> B[Comandos e interfaces]
+    B --> C[Orquestração]
     C --> D[Publicação de mídias]
-    C --> E[Exportação e arquivamento]
+    C --> E[Transcrição e exportação]
     C --> F[Atendimento e configurações]
-    D --> G[Processamento e validação de mídias]
+    D --> G[Processamento de mídias]
     E --> G
-    E --> H[HTML e pacotes ZIP]
+    E --> H[HTML e ZIP]
     F --> I[(SQLite)]
-    C -. monitoramento .-> J[Monitor de recursos]
+    C -.-> J[Monitoramento de recursos]
 ```
 
-Diagrama conceitual das responsabilidades; não representa uma topologia de implantação nem expõe detalhes internos de autorização.
+## Componentes
 
-## Responsabilidades
+| Componente | Responsabilidade |
+| --- | --- |
+| Interfaces | Comandos, painéis e interações no Discord |
+| Publicação | Preparação de conteúdo, prévias e envio de arquivos |
+| Exportação | Geração de HTML, organização de anexos e pacotes ZIP |
+| Persistência | Configuração por servidor e migração do banco SQLite |
+| Monitoramento | Acompanhamento de memória, CPU e espaço temporário |
+| Segurança | Controle de acesso e tratamento de informações sensíveis |
 
-- **Integração e interfaces:** comandos, painéis e interações com o Discord.
-- **Publicação:** preparação de conteúdo, prévias e transferência de arquivos.
-- **Exportação:** geração de HTML, organização de anexos e criação de pacotes ZIP.
-- **Persistência:** configuração por servidor, migração de dados e armazenamento SQLite.
-- **Monitoramento:** acompanhamento de memória, CPU, espaço temporário e continuidade de operações.
-- **Segurança:** validação de acessos, tratamento de credenciais e redução de informações sensíveis em logs.
+## Decisões técnicas
 
-## Decisões de projeto
+- Operações assíncronas para lidar com entrada e saída de dados.
+- Separação das tarefas de processamento selecionadas do fluxo principal.
+- SQLite para armazenamento persistente de configurações.
+- SHA-256 para verificação de integridade dos arquivos exportados.
 
-A divisão em módulos facilita a manutenção e a separação das responsabilidades. Operações assíncronas e execução de tarefas selecionadas fora do fluxo principal ajudam a organizar trabalhos de entrada e saída e processamento de arquivos.
-
-Os arquivos exportados incluem mecanismos de verificação de integridade. O armazenamento persistente utiliza SQLite e possui suporte a migração de esquema.
-
-## Validação e operação
-
-A arquitetura modular é utilizada pelo Youkai em seu ambiente real de operação no Discord. Os fluxos funcionais foram testados durante o desenvolvimento e validados no uso da comunidade.
-
-A evolução da arquitetura acompanha as necessidades operacionais, com foco na separação de responsabilidades, no gerenciamento de recursos e na manutenção das funcionalidades. Esta documentação apresenta uma visão de alto nível, preservando os detalhes internos da implantação.
+O diagrama apresenta a divisão funcional do sistema em operação. Os detalhes internos da implantação são mantidos fora da documentação pública.
